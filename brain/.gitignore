@@ -1,0 +1,12 @@
+# operational state, not knowledge
+.state/
+
+# editor detritus
+.obsidian/workspace*
+.obsidian/cache
+*.swp
+*~
+.DS_Store
+
+# OneDrive conflict markers
+*conflicted copy*

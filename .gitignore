@@ -1,0 +1,24 @@
+# Python venv (created by setup.sh)
+scripts/.venv/
+
+# Python bytecode
+**/__pycache__/
+*.pyc
+
+# Vault operational state (per-recipient, never shared)
+brain/.state/
+
+# Obsidian workspace state (per-recipient)
+brain/.obsidian/workspace*
+brain/.obsidian/cache
+
+# OS / editor detritus
+.DS_Store
+*.swp
+*~
+
+# Local secrets / env files (defensive -- repo has no .env usage today)
+*.env
+
+# OneDrive conflict markers (defensive -- recipient is on Mac, but harmless)
+*conflicted copy*

@@ -1,0 +1,8 @@
+# Project directory-name patterns to skip during /process-sessions.
+# Syntax: gitignore-style. One pattern per line. # for comments.
+#
+# Examples:
+# *-sandbox
+# *-scratch
+# some-specific-project-hash
+
